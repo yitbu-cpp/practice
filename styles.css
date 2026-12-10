@@ -1,0 +1,27 @@
+h1,h2 {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: aliceblue;
+      }
+body{
+    background-color: brown;
+    color: blue;
+      }
+.captain{
+    font-weight: bold;
+    color:rgb(155, 155, 176);
+}
+#match{
+    font-size: larger;
+    font-style: italic;
+}
+.warning{
+    color: rgb(237, 239, 231);/*i made teh color like a dark yelewish thing cause i like that one
+    */
+}
+main p{
+    font-size: 18px;
+}
+header, footer {
+    text-align: center;
+}
+
