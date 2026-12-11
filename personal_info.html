@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="personal information of citizens">
+    <meta name="author" content="Yitbarek Yonas">
+    <link rel="stylesheet" href="styles.css">
+    <title>personal information</title>
+</head>
+
+<body>
+    <header>
+        <h1>Personal information</h1>
+    </header>
+        <main>
+                <form action="#" method="post">
+            <fieldset>
+                <legend>personal information</legend>
+                <p>Carefully read the following form and fill every one of them, you are obligated by law to fill this
+                    form.
+                </p>
+                <div class="bb"><label for="Full_name"> Full name:</label>
+                    <input type="text" id="Full_name" name="full_name" placeholder="ujulu bangada matula" required>
+                </div>
+                <div class="bb">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" placeholder="you@gmail.com">
+                </div>
+                <div class="bb">
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" name="password" required minlength="6">
+                </div>
+                <div class="bb">
+                    <label for="age">Age:</label>
+                    <input type="number" id="age" name="age" min="12" max="100">
+                </div>
+                <div class="bb">
+                    <label for="date">Birth Date:</label>
+                    <input type="date" id="date" name="birth_date">
+                </div>
+                <div class="bb">
+                    <fieldset>
+                        <legend>Gender:</legend>
+                        <label for="male">Male</label>
+                        <input type="radio" id="male" name="gender" value="male"><br>
+                        <label for="female">Female</label>
+                        <input type="radio" id="female" name="gender" value="female"><br>
+                        <label for="other">Other</label>
+                        <input type="radio" id="other" name="gender" value="other">
+                    </fieldset>
+                </div>
+            </fieldset>
+            <fieldset>
+                <legend>preferece</legend>
+                <div class="cc">
+                    <fieldset>
+                        <legend>Hobbies:</legend>
+                        <label for="football">Football</label>
+                        <input type="checkbox" id="football" name="hobbies" value="football"><br>
+                        <label for="chess">Chess</label>
+                        <input type="checkbox" id="chess" name="hobbies" value="chess"><br>
+                        <label for="reading">Reading</label>
+                        <input type="checkbox" id="reading" name="hobbies" value="reading"><br>
+                        <label for="running">Running</label>
+                        <input type="checkbox" id="running" name="hobbies" value="running"><br>
+                        <label for="movies">Watching movies</label>
+                        <input type="checkbox" id="movies" name="hobbies" value="watching movies">
+                    </fieldset>
+                </div>
+                <div class="cc">
+                    <label for="comment">Your thought about the current administration:</label>
+                    <textarea id="comment" name="comment" rows="4" cols="20" maxlength="60" minlength="5"></textarea>
+                </div>
+                <div class="cc">
+                    <label for="profession">Profession:</label>
+                    <select id="profession" name="profession">
+                        <option value="student">Student</option>
+                        <option value="developer">Developer</option>
+                        <option value="teacher">Teacher</option>
+                        <option value="athlete">Athlete</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+                <div class="cc">
+                    <label for="country">Country:</label>
+                    <input type="text" readonly value="Ethiopia" id="country" name="country">
+                </div>
+                <div>
+                    <label for="id">ID type:</label>
+                    <input type="text" disabled value="National ID" id="id">
+                </div>
+                <div class="cc">
+                    <p>I filled the form with a correct information about me, and I agree that if any of these
+                        information I
+                        submitted found to be false or not true, I will take the full responsibility.</p>
+                    <label for="consent">I agree</label>
+                    <input type="checkbox" id="consent" name="consent" required>
+                </div>
+            </fieldset>
+            <div id="aa">
+                <button class="give" type="submit">Submit</button>
+                <button class="del" type="reset">Clear</button>
+            </div>
+    </form>
+    </main>
+    <footer>
+        <p><small>&copy; yitbarek</small></p>
+    </footer>
+</body>
+
+</html>
