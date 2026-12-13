@@ -1,38 +1,23 @@
 * {
     box-sizing: border-box;
-
-}
-
-body {
-    background-color: rgb(87, 85, 85);
 }
 
 main {
-    display: flex;
-    gap: 10px;
-
-    
-}
-
-.check{
-    position:absolute;
-    top: 10px;
-    right:40px;
-}
-
-.blue {
-    display:flex;
-    border-color: antiquewhite;
-    flex:1;
-    position:relative;
+    background-color: rgb(91, 92, 92);
+    color: aliceblue;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 2px;
+    border-radius: 2px;
 
 }
-.blue fieldset{
-    flex:1;
+#live{
+    grid-column: span 2;
 }
 
-.blue:hover {
-    color: rgb(248, 249, 250);
-    background-color: black;
+div:hover{
+    background-color: rgb(244, 241, 241);
+    color:black;
     transition: background-color 1s, color 1s;
 }
